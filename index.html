@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АО «Агропромцифра» — Версия 2: Кинематографичный Split + Горизонтальная галерея (8099)</title>
+  <meta name="description" content="Единственный ИТ-интегратор со своим центром компетенций. Проектируем, разрабатываем и внедряем цифровые решения для АПК и смежных отраслей." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+  <!-- VERTICAL SECTION RAIL (01-07) -->
+  <nav class="section-rail is-dark" id="sectionRail" aria-label="Навигация по экранам">
+    <a href="#heroSection" class="rail-item is-active" data-rail="heroSection"><span>01</span></a>
+    <a href="#scale" class="rail-item" data-rail="scale"><span>02</span></a>
+    <a href="#manifesto" class="rail-item" data-rail="manifesto"><span>03</span></a>
+    <a href="#routes" class="rail-item" data-rail="routes"><span>04</span></a>
+    <a href="#tasks" class="rail-item" data-rail="tasks"><span>05</span></a>
+    <a href="#cases" class="rail-item" data-rail="cases"><span>06</span></a>
+    <a href="#contact" class="rail-item" data-rail="contact"><span>07</span></a>
+  </nav>
+
+  <!-- HIDDEN GD DEFENSE MODE BANNER (TOGGLE VIA SHIFT+G OR FOOTER) -->
+  <div class="defense-banner" id="defenseBanner" aria-hidden="true">
+    <span>Режим защиты концепции перед ГД · Shift+G — скрыть · Shift+W — колос</span>
+    <button type="button" id="defenseExitBtn">Выйти</button>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header is-dark" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="АО «Агропромцифра» — На главную"><svg xmlns="http://www.w3.org/2000/svg" class="apc-wordmark" width="228" height="18" viewBox="0 0 216 17" fill="none"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M24.6306 14.0717L23.2285 16.5003L17.6202 16.5002L16.218 14.0718C16.2056 14.0656 11.1035 14.0717 10.6094 14.0717L12.0118 11.6432C13.8813 11.6432 15.7505 11.6432 17.6199 11.6432L19.0221 14.0717H21.8263C20.8916 12.4528 19.9568 10.8338 19.0221 9.21475H21.8262C21.8265 9.21462 24.397 13.6669 24.6306 14.0717H24.6306Z" fill="url(#paint0_linear_13_1833)"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M19.0209 9.21394L19.0211 9.21401L20.4232 6.78546C19.0211 4.35697 17.619 1.92848 16.2169 -0.500002L13.4127 -0.499939C13.4127 -0.500002 10.8631 3.91589 10.6085 4.35703L12.0105 6.78546L9.2064 6.78552C9.20634 6.78546 5.38196 13.4094 5 14.0709L6.40211 16.4995C6.41443 16.4933 11.5165 16.4994 12.0106 16.4994L10.6085 14.0709L7.80442 14.0709C7.80423 14.0708 10.3739 9.62016 10.6084 9.21407H10.6085L10.6085 9.21401C13.4127 9.21401 16.2167 9.21401 19.0209 9.21401V9.21394ZM12.0106 6.78546L14.8148 1.92848L17.619 6.78533C15.7499 6.79143 13.8798 6.7854 12.0106 6.7854V6.78546Z" fill="url(#paint1_linear_13_1833)"></path><path d="M31.7814 10.193H36.0349L33.9268 6.24061L31.7814 10.193ZM27.4336 14.0702L32.9105 4.35544H35.0937L40.6679 14.0702H38.127L36.9602 11.9434H30.8026L29.6702 14.0702H27.4336ZM42.5281 14.0702V4.35544H51.3367L50.3388 6.05249H44.7898V14.0701H42.5281V14.0702ZM60.5773 6.03351H55.4925V8.61211H60.5773C60.9726 8.61211 61.2393 8.55568 61.3836 8.44265C61.5216 8.32672 61.5906 8.12591 61.5906 7.84052V6.80529C61.5906 6.51682 61.5216 6.31588 61.3836 6.20304C61.2393 6.09019 60.9725 6.03358 60.5773 6.03358V6.03351ZM53.2748 14.0702V4.35544H61.5716C62.3371 4.35544 62.9018 4.50284 63.2687 4.7915C63.6074 5.08939 63.78 5.57251 63.78 6.24061V8.40514C63.78 9.05753 63.6074 9.5343 63.2687 9.83238C62.9112 10.1366 62.3464 10.2871 61.5716 10.2871H55.4924V14.0703H53.2747L53.2748 14.0702ZM66.302 6.65468C66.302 5.77332 66.462 5.17427 66.7883 4.84798C67.1334 4.52169 67.7732 4.3555 68.7081 4.3555H75.8569C76.7979 4.3555 77.4315 4.52169 77.761 4.84798C78.0997 5.17101 78.2691 5.77024 78.2691 6.65468V11.7741C78.2691 12.6587 78.0997 13.2609 77.761 13.584C77.4284 13.907 76.7948 14.0702 75.8569 14.0702H68.7081C67.7764 14.0702 67.1365 13.9071 66.7883 13.584C66.462 13.2577 66.302 12.6555 66.302 11.7741V6.65468ZM68.5574 12.2446H76.0106V6.09013H68.5574V12.2446ZM83.6001 14.0702V6.18419H90.0307V14.0702H92.2924V4.35544H89.8863H81.3383V6.65462V14.0701H83.6L83.6001 14.0702ZM102.57 6.03351H97.4854V8.61211H102.57C102.965 8.61211 103.232 8.55568 103.376 8.44265C103.514 8.32672 103.583 8.12591 103.583 7.84052V6.80529C103.583 6.51682 103.514 6.31588 103.376 6.20304C103.232 6.09019 102.965 6.03358 102.57 6.03358V6.03351ZM95.2676 14.0702V4.35544H103.565C104.33 4.35544 104.895 4.50284 105.262 4.7915C105.6 5.08939 105.773 5.57251 105.773 6.24061V8.40514C105.773 9.05753 105.6 9.5343 105.262 9.83238C104.904 10.1366 104.339 10.2871 103.565 10.2871H97.4854V14.0703H95.2676V14.0702ZM108.295 6.65468C108.295 5.77332 108.455 5.17427 108.781 4.84798C109.126 4.52169 109.766 4.3555 110.701 4.3555H117.85C118.791 4.3555 119.424 4.52169 119.754 4.84798C120.092 5.17101 120.262 5.77024 120.262 6.65468V11.7741C120.262 12.6587 120.092 13.2609 119.754 13.584C119.421 13.907 118.788 14.0702 117.85 14.0702H110.701C109.769 14.0702 109.129 13.9071 108.781 13.584C108.455 13.2577 108.295 12.6555 108.295 11.7741V6.65468ZM110.55 12.2446H118.003V6.09013H110.55V12.2446ZM123.314 14.0702V4.35544H125.136L129.71 10.2275L134.189 4.35544H135.996V14.0702H133.91V8.06314C133.91 7.8906 133.916 7.74627 133.926 7.63336C133.942 7.48275 133.96 7.282 133.982 7.03111C133.92 7.15037 133.86 7.26629 133.807 7.37612C133.753 7.48916 133.703 7.58008 133.662 7.65227C133.559 7.83725 133.477 7.96908 133.418 8.04749L129.763 12.9033H129.315L125.667 8.02864C125.551 7.87803 125.434 7.70241 125.325 7.49858C125.205 7.31668 125.124 7.15985 125.083 7.03117C125.102 7.23506 125.118 7.42337 125.136 7.59585V8.0632V14.0703H123.314V14.0702ZM141.285 4.35544V12.2445H147.722V4.35544H149.983V12.2445H152.069V15.5163H149.983V14.0701H146.988H141.436C140.498 14.0701 139.864 13.907 139.534 13.5839C139.196 13.2607 139.026 12.6586 139.026 11.774V4.35544H141.285H141.285ZM166.256 14.0702V4.35544H164.713L157.881 10.0832C157.596 10.3028 157.388 10.4753 157.26 10.6071C157.134 10.7325 156.971 10.9083 156.77 11.134C156.786 10.9019 156.802 10.6918 156.811 10.5098C156.824 10.3248 156.836 10.1492 156.846 9.98601C156.858 9.83534 156.865 9.65972 156.865 9.4557V4.35538H154.829V14.0701H156.375L163.508 8.06307C163.69 7.90932 163.841 7.77134 163.96 7.65221C164.095 7.52359 164.214 7.39805 164.318 7.27258C164.311 7.38561 164.299 7.53302 164.283 7.71492C164.264 7.8999 164.249 8.03486 164.239 8.1227C164.227 8.31089 164.22 8.54293 164.22 8.81908V14.0701H166.256L166.256 14.0702ZM178.678 6.03351H182.514C182.894 6.03351 183.164 6.09635 183.324 6.22182C183.462 6.34102 183.528 6.54177 183.528 6.82407V9.68806C183.528 9.96728 183.462 10.1678 183.324 10.287C183.173 10.4032 182.903 10.4596 182.514 10.4596H178.678V6.03351ZM178.678 14.0326V12.2634H183.528C184.293 12.2634 184.858 12.1191 185.225 11.8336C185.563 11.5294 185.736 11.0463 185.736 10.3813V6.24061C185.736 5.58822 185.563 5.1115 185.225 4.81016C184.867 4.50919 184.302 4.35544 183.528 4.35544H178.75H177.357H171.278C170.516 4.35544 169.951 4.50284 169.584 4.7915C169.246 5.08939 169.079 5.57251 169.079 6.24061V10.3813C169.079 11.0369 169.246 11.5137 169.584 11.8085C169.942 12.1128 170.507 12.2634 171.278 12.2634H176.191V14.0326H178.678ZM172.276 6.03351H176.191V10.4596H172.276C171.909 10.4596 171.639 10.3968 171.466 10.2715C171.328 10.1492 171.259 9.95151 171.259 9.66921V6.80523C171.259 6.51676 171.328 6.31582 171.466 6.20297C171.617 6.09013 171.887 6.03351 172.276 6.03351ZM195.641 6.03351H190.556V8.61211H195.641C196.037 8.61211 196.303 8.55568 196.447 8.44265C196.585 8.32672 196.655 8.12591 196.655 7.84052V6.80529C196.655 6.51682 196.585 6.31588 196.447 6.20304C196.303 6.09019 196.036 6.03358 195.641 6.03358V6.03351ZM188.339 14.0702V4.35544H196.636C197.401 4.35544 197.966 4.50284 198.333 4.7915C198.671 5.08939 198.844 5.57251 198.844 6.24061V8.40514C198.844 9.05753 198.671 9.5343 198.333 9.83238C197.975 10.1366 197.41 10.2871 196.636 10.2871H190.556V14.0703H188.339L188.339 14.0702ZM204.114 10.193H208.368L206.259 6.24061L204.114 10.193ZM199.766 14.0702L205.243 4.35544H207.426L213.001 14.0702H210.46L209.293 11.9434H203.135L202.003 14.0702H199.766Z" fill="currentColor"></path></g><defs><linearGradient id="paint0_linear_13_1833" x1="14.7116" y1="9.54966" x2="17.1327" y2="18.1194" gradientUnits="userSpaceOnUse"><stop stop-color="#0EC539"></stop><stop offset="1" stop-color="#2DF9FC"></stop></linearGradient><linearGradient id="paint1_linear_13_1833" x1="9.51244" y1="0.281452" x2="19.0329" y2="16.168" gradientUnits="userSpaceOnUse"><stop stop-color="#0EC539"></stop><stop offset="1" stop-color="#2DF9FC"></stop></linearGradient><clipPath id="clip0_13_1833"><rect class="apc-wordmark" width="228" height="18" fill="white"></rect></clipPath></defs></svg></a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#routes" data-nav="business">Бизнесу</a>
+        <a href="#routes" data-nav="gov">Государству</a>
+        <a href="#tasks">Направления</a>
+        <a href="#cases">Проекты</a>
+        <a href="about.html">О компании</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn-header" data-prefill="Обсуждение проекта">Обсудить проект</a>
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="#routes" class="mobile-link">Бизнесу</a>
+      <a href="#routes" class="mobile-link">Государству</a>
+      <a href="#tasks" class="mobile-link">Направления и задачи</a>
+      <a href="#cases" class="mobile-link">Проекты и кейсы</a>
+      <a href="about.html" class="mobile-link">О компании</a>
+      <a href="contacts.html" class="mobile-link">Контакты</a>
+      <a href="#contact" class="btn-primary mobile-cta">Обсудить проект</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- SCREEN 1: HERO (DARK, 4-PLANE 60 FPS 2.5D PARALLAX WHEAT EAR) -->
+    <section class="hero theme-dark" id="heroSection" data-theme="dark">
+      <div class="hero-media" aria-hidden="true">
+        <div class="hero-plane hero-plane-far" id="heroPlaneFar">
+          <img src="assets/hero-parallax-far.jpg" alt="" class="hero-far-img" fetchpriority="high" />
+        </div>
+        <div class="hero-plane hero-plane-mid" id="heroPlaneMid">
+          <img src="assets/hero-digital-wheat.jpg" alt="" class="hero-wheat" id="heroWheat" fetchpriority="high" />
+        </div>
+        <div class="hero-vignette"></div>
+        <div class="hero-ambient-glow" id="heroGlow"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-content" id="heroContent">
+          <h1 class="hero-title is-cinematic">
+            <span class="reveal-line"><span>Единый ИТ-интегратор</span></span>
+            <span class="reveal-line"><span>для рынка <em class="text-mint">АПК России</em></span></span>
+          </h1>
+          <p class="hero-lead">
+            Создаём и внедряем цифровые системы, на которых работает отрасль. От поля и переработки — до национальных платформ.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary" data-prefill="Обсуждение проекта">
+              <span>Обсудить проект</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#tasks" class="btn-ghost-dark">Смотреть направления</a>
+          </div>
+        </div>
+
+        <div class="hero-footer">
+          <a href="#scale" class="scroll-cue">
+            <span class="scroll-cue-line"></span>
+            <span>Листайте вниз</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Z-NEAR 60 FPS FOREGROUND LAYER (SANDWICHED ABOVE TYPE EDGE) -->
+      <canvas class="hero-near-canvas" id="heroNearCanvas" aria-hidden="true"></canvas>
+    </section>
+
+    <!-- SCREEN 2: SCALE BENTO (DARK, FIGMA-INSPIRED ASYMMETRY) -->
+    <section class="scale-section theme-dark" id="scale" data-theme="dark">
+      <div class="container">
+        <div class="bento-grid">
+          <!-- LEFT LARGE CARD: GEOGRAPHY + COMBINE -->
+          <article class="bento-card bento-main reveal">
+            <div class="bento-main-top">
+              <div class="live-status">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span>Работаем по всей стране</span>
+              </div>
+              <h2 class="bento-geo-title">
+                Платформы и решения работают <span class="text-mint">по всей России</span>
+              </h2>
+              <a href="#contact" class="btn-pill-dark" data-prefill="Федеральный или региональный проект">
+                Обсудить проект
+              </a>
+            </div>
+            <div class="bento-photo-wrap">
+              <img src="assets/bento-combine-dark.jpg" alt="Современный комбайн в поле на закате" class="bento-photo" loading="lazy" />
+              <!-- SUBTLE 89-REGION FEDERAL RADAR PULSE OVERLAY -->
+              <svg class="bento-radar" viewBox="0 0 640 240" fill="none" aria-hidden="true">
+                <path class="radar-arc" d="M72 92 Q 210 28, 360 76 T 572 62" stroke="#2CD5C4" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 5"/>
+                <path class="radar-arc" d="M118 122 Q 285 68, 464 106" stroke="#2CD5C4" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="2 6"/>
+                <g class="radar-node n1"><circle cx="96" cy="86" r="2.5" fill="#4EF0D6"/><circle class="radar-ring" cx="96" cy="86" r="9" stroke="#2CD5C4"/></g>
+                <g class="radar-node n2"><circle cx="212" cy="54" r="2.8" fill="#4EF0D6"/><circle class="radar-ring" cx="212" cy="54" r="11" stroke="#2CD5C4"/></g>
+                <g class="radar-node n3"><circle cx="348" cy="72" r="3" fill="#4EF0D6"/><circle class="radar-ring" cx="348" cy="72" r="12" stroke="#2CD5C4"/></g>
+                <g class="radar-node n4"><circle cx="464" cy="102" r="2.5" fill="#4EF0D6"/><circle class="radar-ring" cx="464" cy="102" r="10" stroke="#2CD5C4"/></g>
+                <g class="radar-node n5"><circle cx="556" cy="64" r="2.6" fill="#4EF0D6"/><circle class="radar-ring" cx="556" cy="64" r="10" stroke="#2CD5C4"/></g>
+              </svg>
+            </div>
+          </article>
+
+          <!-- RIGHT COLUMN -->
+          <div class="bento-right">
+            <!-- TOP RIGHT: SCROLLABLE / INTERACTIVE METRICS -->
+            <article class="bento-card bento-metrics reveal" id="bentoMetrics" tabindex="0" aria-label="Ключевые показатели масштаба">
+              <div class="bento-metrics-head">
+                <p class="metric-caption" id="metricCaption">
+                  Платформами и решениями АПЦ пользуются сельхозпроизводители по всей стране
+                </p>
+                <div class="metric-arrows" aria-label="Переключить показатель">
+                  <button type="button" class="icon-circle" id="metricPrev" aria-label="Предыдущий показатель">←</button>
+                  <button type="button" class="icon-circle" id="metricNext" aria-label="Следующий показатель">→</button>
+                </div>
+              </div>
+
+              <div class="metric-stage">
+                <div class="metric-value" id="metricValue">120 000+</div>
+                <div class="metric-sub" id="metricSub">сельхозтоваропроизводителей используют решения компании</div>
+              </div>
+
+              <div class="metric-dots" id="metricDots" role="tablist" aria-label="Выбор показателя"></div>
+            </article>
+
+            <!-- BOTTOM RIGHT: BOLD COMPANY MANIFESTO CARD -->
+            <article class="bento-card bento-thesis reveal">
+              <div class="bento-thesis-visual" aria-hidden="true">
+                <img src="assets/bento-competence-core.jpg" alt="Инженерный 3D-макет рельефа полей центра компетенций АПЦ" loading="lazy" />
+              </div>
+              <div class="bento-thesis-body">
+                <span class="thesis-mark" aria-hidden="true">“</span>
+                <p class="thesis-quote">
+                  Единственный ИТ-интегратор со своим центром компетенций. Мы полностью меняем ИТ-ландшафт отрасли.
+                </p>
+                <div class="thesis-foot">
+                  <span>АО «Агропромцифра»</span>
+                  <span class="thesis-sep">·</span>
+                  <span>Экспертиза + разработка</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+                                        <!-- HORIZON GLOW + STATIC 6x2 ARCHITECTURAL MONOCHROME LOGO WALL -->
+        <div class="trust-strip reveal">
+          <div class="trust-horizon" aria-hidden="true"></div>
+          <div class="trust-wall-head">
+            <span class="trust-wall-label">Нам доверяют лидеры рынка, институты и отраслевые союзы</span>
+          </div>
+          <div class="trust-grid-6x2" aria-label="Клиенты и партнёры АО «Агропромцифра»">
+            <div class="trust-cell" title="Ростелеком"><img src="assets/partners/mono/rostelecom.png" alt="Ростелеком" loading="lazy" /></div>
+            <div class="trust-cell" title="Черноголовка"><img src="assets/partners/mono/chernogolovka.png" alt="Черноголовка" loading="lazy" /></div>
+            <div class="trust-cell" title="АгроТерра"><img src="assets/partners/mono/agroterra.png" alt="АгроТерра" loading="lazy" /></div>
+            <div class="trust-cell" title="Московская биржа"><img src="assets/partners/mono/moex.png" alt="Московская биржа" loading="lazy" /></div>
+            <div class="trust-cell" title="ГК ВИК"><img src="assets/partners/mono/vik.png" alt="ГК ВИК" loading="lazy" /></div>
+            <div class="trust-cell" title="Ruseed"><img src="assets/partners/mono/ruseed.png" alt="Ruseed" loading="lazy" /></div>
+            <div class="trust-cell" title="ЦРПТ"><img src="assets/partners/mono/crpt.png" alt="ЦРПТ" loading="lazy" /></div>
+            <div class="trust-cell" title="Флант"><img src="assets/partners/mono/flant.png" alt="Флант" loading="lazy" /></div>
+            <div class="trust-cell" title="Сколково"><img src="assets/partners/mono/skolkovo.png" alt="Сколково" loading="lazy" /></div>
+            <div class="trust-cell" title="МГИМО"><img src="assets/partners/mono/mgimo.png" alt="МГИМО" loading="lazy" /></div>
+            <div class="trust-cell" title="РГАУ-МСХА им. Тимирязева"><img src="assets/partners/mono/timiryazev.png" alt="РГАУ-МСХА им. Тимирязева" loading="lazy" /></div>
+            <div class="trust-cell" title="Российский Союз химиков"><img src="assets/partners/mono/rsh.png" alt="Российский Союз химиков" loading="lazy" /></div>
+          </div>
+          <div class="trust-wall-foot">
+            <a href="about.html" class="trust-more-link">Учредители, нормативный мандат и руководство → О компании</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: DUAL POSITIONING MANIFESTO (DARK, ZNGR CONVERGENCE ON SCROLL) -->
+    <section class="manifesto-section theme-dark" id="manifesto" data-theme="dark">
+      <div class="manifesto-sticky">
+        <div class="container manifesto-inner">
+          <div class="manifesto-kicker">Двойная сила одной компании</div>
+
+          <div class="manifesto-stage" id="manifestoStage">
+            <div class="manifesto-row manifesto-row-top" id="manifestoTop">
+              <div class="manifesto-word is-solid">ДЕЛАЕМ</div>
+              <p class="manifesto-note">
+                Как единый ИТ-интегратор: проектируем архитектуру, пишем код и запускаем системы любой сложности.
+              </p>
+            </div>
+
+            <div class="manifesto-core" id="manifestoCore">
+              <span class="core-line" aria-hidden="true"></span>
+              <p class="core-text">
+                Одна команда, два контура ответственности: инженерная разработка + знание отрасли изнутри
+              </p>
+              <span class="core-line" aria-hidden="true"></span>
+            </div>
+
+            <div class="manifesto-row manifesto-row-bottom" id="manifestoBottom">
+              <p class="manifesto-note">
+                Как центр компетенций АПК: знаем экономику поля, элеваторов, переработки, биржи и отраслевых ГИС.
+              </p>
+              <div class="manifesto-word is-outline" id="manifestoKnow">ЗНАЕМ КАК</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: FULL-BLEED 100vw INTERACTIVE SPLIT (50/50 -> 64/36 ON HOVER) -->
+    <section class="split-section" id="routes" data-theme="dark">
+      <div class="split-wrap" id="splitWrap">
+        <article class="split-pane split-business" data-drawer="business" tabindex="0" role="button" aria-label="Раздел Бизнесу">
+          <img src="assets/project-platforms-terminal.jpg" alt="" class="split-bg" />
+          <div class="split-scrim"></div>
+          <div class="split-inner">
+            <div class="split-top">
+              <span class="split-idx">БИЗНЕСУ</span>
+              <span class="split-meta">Холдинги · Переработка · Логистика · Химпром</span>
+            </div>
+            <div class="split-center">
+              <h2 class="split-title">Бизнесу</h2>
+              <p class="split-desc">
+                Цифровизация производства, заказная разработка, поэтапное импортозамещение и прикладной ИИ с измеримым эффектом.
+              </p>
+            </div>
+            <div class="split-foot">
+              <span class="split-link">Продукты и проекты для бизнеса</span>
+              <span class="split-circle" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="split-pane split-gov" data-drawer="gov" tabindex="0" role="button" aria-label="Раздел Государству">
+          <div class="split-inner">
+            <div class="split-top">
+              <span class="split-idx">ГОСУДАРСТВУ</span>
+              <span class="split-meta">Ведомства · Регионы · Отраслевые контуры</span>
+            </div>
+            <div class="split-center">
+              <h2 class="split-title">Государству</h2>
+              <p class="split-desc">
+                ЕЦП АПК, создание, развитие и эксплуатация государственных информационных систем Минсельхоза России, отраслевая аналитика и кибербезопасность.
+              </p>
+            </div>
+            <div class="split-foot">
+              <span class="split-link">Инфраструктура и проекты для государства</span>
+              <span class="split-circle" aria-hidden="true">→</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: "WHAT IS YOUR TASK?" + EQUAL PRODUCTS RIBBON + ADJACENT INDUSTRIES (WHITE) -->
+    <section class="tasks-section theme-light" id="tasks" data-theme="light">
+      <div class="container">
+        <div class="section-head-light tasks-head reveal">
+          <span class="eyebrow-light">Решаем любую задачу</span>
+          <h2 class="section-title-light">Какая у вас задача?</h2>
+        </div>
+
+        <div class="tasks-layout reveal">
+          <ul class="tasks-list" id="tasksList" role="tablist" aria-label="Направления работы">
+            <li>
+              <button type="button" class="task-item is-active" data-task="integration" role="tab" aria-selected="true">
+                <span class="task-name">Системная интеграция</span>
+                <span class="task-indicator" aria-hidden="true"></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="task-item" data-task="custom" role="tab" aria-selected="false">
+                <span class="task-name">Заказная разработка</span>
+                <span class="task-indicator" aria-hidden="true"></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="task-item" data-task="import" role="tab" aria-selected="false">
+                <span class="task-name">Импортозамещение</span>
+                <span class="task-indicator" aria-hidden="true"></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="task-item" data-task="ai" role="tab" aria-selected="false">
+                <span class="task-name">ИИ и работа с данными</span>
+                <span class="task-indicator" aria-hidden="true"></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="task-item" data-task="security" role="tab" aria-selected="false">
+                <span class="task-name">Кибербезопасность</span>
+                <span class="task-indicator" aria-hidden="true"></span>
+              </button>
+            </li>
+          </ul>
+
+          <div class="task-preview" id="taskPreview">
+            <div class="task-preview-media" id="taskMediaStack">
+              <img src="assets/project-ecp-fgis.jpg" alt="Системная интеграция" class="task-slide is-active" data-task-slide="integration" />
+              <img src="assets/project-platforms-terminal.jpg" alt="Заказная разработка" class="task-slide" data-task-slide="custom" />
+              <img src="assets/hero-architect-glass.jpg" alt="Импортозамещение" class="task-slide" data-task-slide="import" />
+              <img src="assets/project-vnitip-biotech.jpg" alt="ИИ и работа с данными" class="task-slide" data-task-slide="ai" />
+              <img src="assets/hero-raytek-cubes.jpg" alt="Кибербезопасность" class="task-slide" data-task-slide="security" />
+            </div>
+            <div class="task-preview-body">
+              <div class="task-proof-line" id="taskProof">1С, ERP, BI, CRM, MDM и отраслевые ФГИС</div>
+              <p class="task-preview-text" id="taskDesc">
+                Объединяем ERP, BI, CRM и MDM в единый контур, подключаем ФГИС через российские сервисные шины и настраиваем обмен данными под форматы предприятия.
+              </p>
+              <div class="task-preview-actions">
+                <a href="#contact" class="btn-dark-solid" id="taskLeadBtn" data-prefill="Системная интеграция">
+                  Обсудить эту задачу
+                </a>
+                <button type="button" class="btn-text-link" id="taskPageBtn" data-drawer="task-integration">
+                  Страница направления →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tasks-bridge reveal">
+          <span>Нестандартная или комплексная задача на стыке контуров?</span>
+          <a href="#contact" data-prefill="Заказная разработка">Соберём архитектуру под ваш процесс →</a>
+        </div>
+
+        <!-- PLATFORMS & SOLUTIONS: EXPANDABLE VERTICAL BLADES -->
+        <div class="products-showcase reveal" id="platformsShowcase">
+          <div class="pv-head">
+            <div>
+              <span class="eyebrow-light">Собственные платформы и отраслевые решения</span>
+              <h3 class="pv-title">Экосистема продуктов для АПК</h3>
+            </div>
+          </div>
+
+          <div class="v3-blades" id="v3Blades">
+            <article class="v3-blade is-open" tabindex="0">
+              <img src="assets/blade-ecp-apk.jpg" alt="Единая цифровая платформа АПК" class="v3-blade-img" />
+              <video class="v3-blade-video" autoplay muted loop playsinline preload="metadata" poster="assets/blade-ecp-apk.jpg" aria-hidden="true">
+                <source src="assets/videos/blade-ecp-apk.mp4" type="video/mp4" />
+              </video>
+              <div class="v3-blade-scrim"></div>
+              <div class="v3-blade-body">
+                <div class="v3-blade-kicker">Сервисы · Данные · Обучение</div>
+                <h4 class="v3-blade-title">ЕЦП АПК</h4>
+                <div class="v3-blade-extra">
+                  <p class="v3-blade-desc">Объединяет отраслевые данные и бизнес-сервисы в одном личном кабинете. Упрощает доступ к рынку и взаимодействие с государством.</p>
+                  <button type="button" class="btn-pill-dark" data-drawer="prod-ecp">Подробнее о платформе</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="v3-blade" tabindex="0">
+              <img src="assets/blade-agroport.jpg" alt="АгроПорт" class="v3-blade-img" />
+              <video class="v3-blade-video" muted loop playsinline preload="metadata" poster="assets/blade-agroport.jpg" aria-hidden="true">
+                <source src="assets/videos/blade-agroport.mp4" type="video/mp4" />
+              </video>
+              <div class="v3-blade-scrim"></div>
+              <div class="v3-blade-body">
+                <div class="v3-blade-kicker">Производство · Учёт · Управление</div>
+                <h4 class="v3-blade-title">АгроПорт</h4>
+                <div class="v3-blade-extra">
+                  <p class="v3-blade-desc">Маркетплейс цифровых решений для АПК: ПО для производства и управления хозяйством в одном каталоге. Сравните продукты и выберите решение под свою задачу.</p>
+                  <button type="button" class="btn-pill-dark" data-drawer="prod-agroport">Подробнее о платформе</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="v3-blade" tabindex="0">
+              <img src="assets/blade-biopulse.jpg" alt="БиоПульс" class="v3-blade-img" />
+              <video class="v3-blade-video" muted loop playsinline preload="metadata" poster="assets/blade-biopulse.jpg" aria-hidden="true">
+                <source src="assets/videos/blade-biopulse.mp4" type="video/mp4" />
+              </video>
+              <div class="v3-blade-scrim"></div>
+              <div class="v3-blade-body">
+                <div class="v3-blade-kicker">Животноводство · Птицеводство · Ветеринария</div>
+                <h4 class="v3-blade-title">БиоПульс</h4>
+                <div class="v3-blade-extra">
+                  <p class="v3-blade-desc">Помогает прогнозировать биориски и контролировать биобезопасность на фермах и комплексах: ветмероприятия, перемещения и лабораторные данные в одном месте.</p>
+                  <button type="button" class="btn-pill-dark" data-drawer="prod-biopulse">Подробнее о платформе</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="v3-blade" tabindex="0">
+              <img src="assets/blade-bilingvo.jpg" alt="Билингво" class="v3-blade-img" />
+              <video class="v3-blade-video" muted loop playsinline preload="metadata" poster="assets/blade-bilingvo.jpg" aria-hidden="true">
+                <source src="assets/videos/blade-bilingvo.mp4" type="video/mp4" />
+              </video>
+              <div class="v3-blade-scrim"></div>
+              <div class="v3-blade-body">
+                <div class="v3-blade-kicker">100 языков · 1000+ пользователей</div>
+                <h4 class="v3-blade-title">Билингво</h4>
+                <div class="v3-blade-extra">
+                  <p class="v3-blade-desc">Переводит речь и презентации на 100 языков с учётом аграрной терминологии: участники лекций, конференций и встреч слушают перевод, читают субтитры и смотрят материалы на своём языке.</p>
+                  <button type="button" class="btn-pill-dark" data-drawer="prod-bilingvo">Подробнее о платформе</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="v3-subline">
+            <span class="v3-subline-label">Наука, образование и отраслевые сервисы</span>
+            <div class="v3-subline-btns">
+              <button type="button" class="v3-mini-btn" data-drawer="prod-pusk">ПУСК (РГАУ-МСХА)</button>
+              <button type="button" class="v3-mini-btn" data-drawer="prod-atlas">Атлас рынков (МГИМО)</button>
+              <button type="button" class="v3-mini-btn" data-drawer="prod-agroacademy">АгроАкадемия (44 вуза)</button>
+              <button type="button" class="v3-mini-btn" data-drawer="prod-greenhouse">Диагностика растений (СтГАУ)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE ADJACENT INDUSTRIES LINE -->
+        <div class="industries-line reveal">
+          <span class="industries-label">АПК и смежные отрасли</span>
+          <div class="industries-items" role="group" aria-label="Сферы и отрасли">
+            <button type="button" class="industry-link" data-drawer="ind-agro">Растениеводство и животноводство</button>
+            <button type="button" class="industry-link" data-drawer="ind-food">Пищевая переработка</button>
+            <button type="button" class="industry-link" data-drawer="ind-logistics">Хранение и логистика</button>
+            <button type="button" class="industry-link" data-drawer="ind-fish">Рыбохозяйственный комплекс</button>
+            <button type="button" class="industry-link" data-drawer="ind-chem">Химическая отрасль</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 6: HORIZONTAL SCROLL-DRIVEN CASES GALLERY -->
+    <section class="hcases-section theme-dark" id="cases" data-theme="dark">
+      <div class="hcases-sticky">
+        <div class="container hcases-head">
+          <div>
+            <span class="eyebrow-dark">Избранные проекты</span>
+            <h2 class="section-title-dark">Реальные эффекты в отрасли</h2>
+          </div>
+          <div class="hcases-head-right">
+            <span class="hcases-hint">Листайте вниз — галерея движется горизонтально</span>
+            <button type="button" class="btn-ghost-dark" data-drawer="all-cases">Все проекты →</button>
+          </div>
+        </div>
+
+        <div class="hcases-viewport">
+          <div class="hcases-track" id="hcasesTrack">
+            <article class="hcase-card case-ecp" data-drawer="case-ral" tabindex="0" role="button">
+              <img src="assets/case-ral-ai.jpg" alt="АО Росагролизинг — ИИ в корпоративном документообороте" class="hcase-img" />
+              <div class="hcase-scrim"></div>
+              <div class="hcase-body">
+                <div class="hcase-top">
+                  <span class="hcase-num">АО «Росагролизинг» · Корпоративный ИИ</span>
+                  <div class="case-micro" aria-hidden="true">
+                    <span class="ecp-badge">100+ документов</span>
+                  </div>
+                </div>
+                <div class="hcase-bottom">
+                  <div class="hcase-metric">1 клик</div>
+                  <p class="hcase-text">Разработали и внедрили ИИ-ассистента во внутренние системы: сотрудник ставит задачу своими словами — ассистент готовит документы, сравнивает версии и вносит правки без передачи данных наружу.</p>
+                  <span class="hcase-open">Смотреть кейс</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="hcase-card case-biopulse" data-drawer="case-vnitip" tabindex="0" role="button">
+              <img src="assets/case-vnitip-selection.jpg" alt="ФНЦ ВНИТИП — Цифровизация селекционного центра" class="hcase-img" />
+              <div class="hcase-scrim"></div>
+              <div class="hcase-body">
+                <div class="hcase-top">
+                  <span class="hcase-num">ФНЦ «ВНИТИП» · Отраслевые системы</span>
+                  <div class="case-micro bio-contours" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="hcase-bottom">
+                  <div class="hcase-metric">MS-DOS → веб</div>
+                  <p class="hcase-text">Заменили программу 1993 года под MS-DOS без документации и исходного кода: проанализировали процессы, разработали архитектуру и веб-приложение для селекции и учёта.</p>
+                  <span class="hcase-open">Смотреть кейс</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="hcase-card case-agroport" data-drawer="case-connector" tabindex="0" role="button">
+              <img src="assets/project-ecp-fgis.jpg" alt="Универсальный коннектор — Интеграция предприятия с ФГИС" class="hcase-img" />
+              <div class="hcase-scrim"></div>
+              <div class="hcase-body">
+                <div class="hcase-top">
+                  <span class="hcase-num">Универсальный коннектор · Интеграция с ФГИС</span>
+                  <div class="case-micro agro-matrix" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+                <div class="hcase-bottom">
+                  <div class="hcase-metric">Учёт → ФГИС</div>
+                  <p class="hcase-text">Коннектор подключает учётные системы, базы данных и файлы предприятия, преобразует данные и передаёт их в ФГИС в одном инструменте — без ручной подготовки.</p>
+                  <span class="hcase-open">Смотреть кейс</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="hcase-card case-bilingvo" data-drawer="case-cybersec" tabindex="0" role="button">
+              <img src="assets/hero-raytek-cubes.jpg" alt="NDA — Защита федеральной сети" class="hcase-img" />
+              <div class="hcase-scrim"></div>
+              <div class="hcase-body">
+                <div class="hcase-top">
+                  <span class="hcase-num">NDA · Защита федеральной сети</span>
+                  <div class="case-micro" aria-hidden="true">
+                    <span class="ecp-badge">Шифрование каналов</span>
+                  </div>
+                </div>
+                <div class="hcase-bottom">
+                  <div class="hcase-metric">Защита сети</div>
+                  <p class="hcase-text">Зашифровали обмен данными между регионами и ЦОДами, не перестраивая сеть: защищённые узлы с резервированием и шифрование каналов поверх действующей сети.</p>
+                  <span class="hcase-open">Смотреть кейс</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="container hcases-progress-wrap">
+          <div class="hcases-progress-track"><span id="hcasesProgress"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 7: LIGHT EDITORIAL NEWS (WHITE) -->
+    <section class="news-section theme-light" id="news" data-theme="light">
+      <div class="container">
+        <div class="news-head reveal">
+          <div>
+            <span class="eyebrow-light">Пресс-центр</span>
+            <h2 class="section-title-light">Новости и события</h2>
+          </div>
+          <button type="button" class="btn-text-link" data-drawer="all-news">Все новости →</button>
+        </div>
+
+        <div class="news-grid reveal">
+          <article class="news-item" data-drawer="news-1" tabindex="0" role="button">
+            <span class="news-rubric">Отрасль</span>
+            <time class="news-date" datetime="2026-10-20">20 октября 2026</time>
+            <h3 class="news-title">
+              Интервью Ольги Чебуниной для «Агроэксперта» на «Золотой осени»: как изменится АПК к 2030 году
+            </h3>
+            <span class="news-more">Читать →</span>
+          </article>
+
+          <article class="news-item" data-drawer="news-2" tabindex="0" role="button">
+            <span class="news-rubric">Мероприятия</span>
+            <time class="news-date" datetime="2026-10-19">19 октября 2026</time>
+            <h3 class="news-title">
+              От сбора данных к готовой аналитике: как ИИ-агенты «Агропромцифры» помогают госсектору
+            </h3>
+            <span class="news-more">Читать →</span>
+          </article>
+
+          <article class="news-item" data-drawer="news-3" tabindex="0" role="button">
+            <span class="news-rubric">Партнёрства</span>
+            <time class="news-date" datetime="2026-10-15">15 октября 2026</time>
+            <h3 class="news-title">
+              «Агропромцифра» и Фонд «Сколково» подписали соглашение о технологическом партнёрстве в АПК
+            </h3>
+            <span class="news-more">Читать →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 8: CLEAN LEAD FORM + FOOTER (DARK) -->
+    <section class="contact-section theme-dark" id="contact" data-theme="dark">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div class="contact-copy">
+            <span class="eyebrow-dark">Начать диалог</span>
+            <h2 class="contact-title">
+              Есть задача в АПК или смежной отрасли?
+            </h2>
+            <p class="contact-lead">
+              Опишите задачу и системы, которые уже используете. Подключим нужных специалистов и предложим удобный формат первой встречи.
+            </p>
+            <div class="contact-sla">200+ специалистов в команде · 100+ цифровых решений для бизнеса</div>
+
+            <div class="contact-direct">
+              <div>
+                <span class="direct-label">По вопросам сотрудничества</span>
+                <a href="tel:+74952601416" class="direct-value">+7 (495) 260-14-16</a>
+                <a href="mailto:sales@agropromcifra.ru" class="direct-value">sales@agropromcifra.ru</a>
+              </div>
+              <div>
+                <span class="direct-label">Общие вопросы и офис</span>
+                <a href="tel:+74951203955" class="direct-value">+7 (495) 120-39-55</a>
+                <a href="mailto:info@agropromcifra.ru" class="direct-value">info@agropromcifra.ru</a>
+              </div>
+            </div>
+            <a href="contacts.html" class="contact-all-link">Адрес офиса в Москве, реквизиты и пресс-служба →</a>
+          </div>
+
+          <form class="lead-form" id="leadForm" novalidate>
+            <div class="form-roles" role="tablist" aria-label="Ваша роль">
+              <button type="button" class="role-tab is-active" data-role="business" role="tab" aria-selected="true">Бизнес / Холдинг</button>
+              <button type="button" class="role-tab" data-role="gov" role="tab" aria-selected="false">Ведомство / Регион</button>
+              <button type="button" class="role-tab" data-role="partner" role="tab" aria-selected="false">Техпартнёр</button>
+            </div>
+            <input type="hidden" name="role" id="formRole" value="Бизнес / Холдинг" />
+
+            <div class="form-topics" role="group" aria-label="Тема обращения">
+              <button type="button" class="topic-chip is-selected" data-topic="Системная интеграция">Интеграция</button>
+              <button type="button" class="topic-chip" data-topic="Заказная разработка">Заказная разработка</button>
+              <button type="button" class="topic-chip" data-topic="Импортозамещение">Импортозамещение</button>
+              <button type="button" class="topic-chip" data-topic="ИИ и работа с данными">ИИ и данные</button>
+              <button type="button" class="topic-chip" data-topic="Кибербезопасность">ИБ</button>
+              <button type="button" class="topic-chip" data-topic="Государственные контуры">Госконтуры</button>
+            </div>
+            <input type="hidden" name="topic" id="formTopic" value="Системная интеграция" />
+
+            <div class="form-industries" role="group" aria-label="Отрасль">
+              <button type="button" class="ind-pill is-selected" data-ind="АПК / Холдинг">АПК / Холдинг</button>
+              <button type="button" class="ind-pill" data-ind="Переработка">Переработка</button>
+              <button type="button" class="ind-pill" data-ind="Логистика">Логистика</button>
+              <button type="button" class="ind-pill" data-ind="Рыбохозяйство">Рыбохозяйство</button>
+              <button type="button" class="ind-pill" data-ind="Химпром">Химпром</button>
+              <button type="button" class="ind-pill" data-ind="Госсектор">Госсектор</button>
+            </div>
+            <input type="hidden" name="industry" id="formIndustry" value="АПК / Холдинг" />
+
+            <div class="smart-match" id="smartMatch">
+              <span class="smart-match-label">Подходящий формат</span>
+              <strong id="smartMatchTitle">Объединение ERP, производственного учёта и контуров ФГИС</strong>
+              <span class="smart-match-meta" id="smartMatchMeta">АПК / Холдинг · Обследование процессов, архитектура и поэтапное внедрение</span>
+            </div>
+
+            <div class="form-row-2">
+              <label class="field">
+                <span>Ваше имя</span>
+                <input type="text" name="name" id="leadName" placeholder="Александр Петров" required />
+              </label>
+              <label class="field">
+                <span>Компания или ведомство</span>
+                <input type="text" name="org" id="leadOrg" placeholder="Агрохолдинг / организация" />
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Телефон или рабочая почта</span>
+              <input type="text" name="contact" id="leadContact" placeholder="+7 (999) 000-00-00 или name@company.ru" required />
+            </label>
+
+            <label class="field">
+              <span>Коротко о задаче</span>
+              <textarea name="message" id="leadMessage" rows="2" placeholder="Например: объединить учёт элеваторов с ERP или оценить переход на российский стек"></textarea>
+            </label>
+
+            <div class="form-footer">
+              <button type="submit" class="btn-primary form-submit">
+                <span id="formSubmitLabel">Запросить архитектуру</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <p class="form-consent">Нажимая кнопку, вы соглашаетесь на обработку персональных данных по 152-ФЗ.</p>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <div class="container">
+          <div class="footer-grid">
+            <div>
+              <div class="footer-brand"><svg xmlns="http://www.w3.org/2000/svg" class="apc-wordmark-sm" width="176" height="14" viewBox="0 0 216 17" fill="none"><g><path fill-rule="evenodd" clip-rule="evenodd" d="M24.6306 14.0717L23.2285 16.5003L17.6202 16.5002L16.218 14.0718C16.2056 14.0656 11.1035 14.0717 10.6094 14.0717L12.0118 11.6432C13.8813 11.6432 15.7505 11.6432 17.6199 11.6432L19.0221 14.0717H21.8263C20.8916 12.4528 19.9568 10.8338 19.0221 9.21475H21.8262C21.8265 9.21462 24.397 13.6669 24.6306 14.0717H24.6306Z" fill="url(#paint0_footer)"></path><path fill-rule="evenodd" clip-rule="evenodd" d="M19.0209 9.21394L19.0211 9.21401L20.4232 6.78546C19.0211 4.35697 17.619 1.92848 16.2169 -0.500002L13.4127 -0.499939C13.4127 -0.500002 10.8631 3.91589 10.6085 4.35703L12.0105 6.78546L9.2064 6.78552C9.20634 6.78546 5.38196 13.4094 5 14.0709L6.40211 16.4995C6.41443 16.4933 11.5165 16.4994 12.0106 16.4994L10.6085 14.0709L7.80442 14.0709C7.80423 14.0708 10.3739 9.62016 10.6084 9.21407H10.6085L10.6085 9.21401C13.4127 9.21401 16.2167 9.21401 19.0209 9.21401V9.21394ZM12.0106 6.78546L14.8148 1.92848L17.619 6.78533C15.7499 6.79143 13.8798 6.7854 12.0106 6.7854V6.78546Z" fill="url(#paint1_footer)"></path><path d="M31.7814 10.193H36.0349L33.9268 6.24061L31.7814 10.193ZM27.4336 14.0702L32.9105 4.35544H35.0937L40.6679 14.0702H38.127L36.9602 11.9434H30.8026L29.6702 14.0702H27.4336ZM42.5281 14.0702V4.35544H51.3367L50.3388 6.05249H44.7898V14.0701H42.5281V14.0702ZM60.5773 6.03351H55.4925V8.61211H60.5773C60.9726 8.61211 61.2393 8.55568 61.3836 8.44265C61.5216 8.32672 61.5906 8.12591 61.5906 7.84052V6.80529C61.5906 6.51682 61.5216 6.31588 61.3836 6.20304C61.2393 6.09019 60.9725 6.03358 60.5773 6.03358V6.03351ZM53.2748 14.0702V4.35544H61.5716C62.3371 4.35544 62.9018 4.50284 63.2687 4.7915C63.6074 5.08939 63.78 5.57251 63.78 6.24061V8.40514C63.78 9.05753 63.6074 9.5343 63.2687 9.83238C62.9112 10.1366 62.3464 10.2871 61.5716 10.2871H55.4924V14.0703H53.2747L53.2748 14.0702ZM66.302 6.65468C66.302 5.77332 66.462 5.17427 66.7883 4.84798C67.1334 4.52169 67.7732 4.3555 68.7081 4.3555H75.8569C76.7979 4.3555 77.4315 4.52169 77.761 4.84798C78.0997 5.17101 78.2691 5.77024 78.2691 6.65468V11.7741C78.2691 12.6587 78.0997 13.2609 77.761 13.584C77.4284 13.907 76.7948 14.0702 75.8569 14.0702H68.7081C67.7764 14.0702 67.1365 13.9071 66.7883 13.584C66.462 13.2577 66.302 12.6555 66.302 11.7741V6.65468ZM68.5574 12.2446H76.0106V6.09013H68.5574V12.2446ZM83.6001 14.0702V6.18419H90.0307V14.0702H92.2924V4.35544H89.8863H81.3383V6.65462V14.0701H83.6L83.6001 14.0702ZM102.57 6.03351H97.4854V8.61211H102.57C102.965 8.61211 103.232 8.55568 103.376 8.44265C103.514 8.32672 103.583 8.12591 103.583 7.84052V6.80529C103.583 6.51682 103.514 6.31588 103.376 6.20304C103.232 6.09019 102.965 6.03358 102.57 6.03358V6.03351ZM95.2676 14.0702V4.35544H103.565C104.33 4.35544 104.895 4.50284 105.262 4.7915C105.6 5.08939 105.773 5.57251 105.773 6.24061V8.40514C105.773 9.05753 105.6 9.5343 105.262 9.83238C104.904 10.1366 104.339 10.2871 103.565 10.2871H97.4854V14.0703H95.2676V14.0702ZM108.295 6.65468C108.295 5.77332 108.455 5.17427 108.781 4.84798C109.126 4.52169 109.766 4.3555 110.701 4.3555H117.85C118.791 4.3555 119.424 4.52169 119.754 4.84798C120.092 5.17101 120.262 5.77024 120.262 6.65468V11.7741C120.262 12.6587 120.092 13.2609 119.754 13.584C119.421 13.907 118.788 14.0702 117.85 14.0702H110.701C109.769 14.0702 109.129 13.9071 108.781 13.584C108.455 13.2577 108.295 12.6555 108.295 11.7741V6.65468ZM110.55 12.2446H118.003V6.09013H110.55V12.2446ZM123.314 14.0702V4.35544H125.136L129.71 10.2275L134.189 4.35544H135.996V14.0702H133.91V8.06314C133.91 7.8906 133.916 7.74627 133.926 7.63336C133.942 7.48275 133.96 7.282 133.982 7.03111C133.92 7.15037 133.86 7.26629 133.807 7.37612C133.753 7.48916 133.703 7.58008 133.662 7.65227C133.559 7.83725 133.477 7.96908 133.418 8.04749L129.763 12.9033H129.315L125.667 8.02864C125.551 7.87803 125.434 7.70241 125.325 7.49858C125.205 7.31668 125.124 7.15985 125.083 7.03117C125.102 7.23506 125.118 7.42337 125.136 7.59585V8.0632V14.0703H123.314V14.0702ZM141.285 4.35544V12.2445H147.722V4.35544H149.983V12.2445H152.069V15.5163H149.983V14.0701H146.988H141.436C140.498 14.0701 139.864 13.907 139.534 13.5839C139.196 13.2607 139.026 12.6586 139.026 11.774V4.35544H141.285H141.285ZM166.256 14.0702V4.35544H164.713L157.881 10.0832C157.596 10.3028 157.388 10.4753 157.26 10.6071C157.134 10.7325 156.971 10.9083 156.77 11.134C156.786 10.9019 156.802 10.6918 156.811 10.5098C156.824 10.3248 156.836 10.1492 156.846 9.98601C156.858 9.83534 156.865 9.65972 156.865 9.4557V4.35538H154.829V14.0701H156.375L163.508 8.06307C163.69 7.90932 163.841 7.77134 163.96 7.65221C164.095 7.52359 164.214 7.39805 164.318 7.27258C164.311 7.38561 164.299 7.53302 164.283 7.71492C164.264 7.8999 164.249 8.03486 164.239 8.1227C164.227 8.31089 164.22 8.54293 164.22 8.81908V14.0701H166.256L166.256 14.0702ZM178.678 6.03351H182.514C182.894 6.03351 183.164 6.09635 183.324 6.22182C183.462 6.34102 183.528 6.54177 183.528 6.82407V9.68806C183.528 9.96728 183.462 10.1678 183.324 10.287C183.173 10.4032 182.903 10.4596 182.514 10.4596H178.678V6.03351ZM178.678 14.0326V12.2634H183.528C184.293 12.2634 184.858 12.1191 185.225 11.8336C185.563 11.5294 185.736 11.0463 185.736 10.3813V6.24061C185.736 5.58822 185.563 5.1115 185.225 4.81016C184.867 4.50919 184.302 4.35544 183.528 4.35544H178.75H177.357H171.278C170.516 4.35544 169.951 4.50284 169.584 4.7915C169.246 5.08939 169.079 5.57251 169.079 6.24061V10.3813C169.079 11.0369 169.246 11.5137 169.584 11.8085C169.942 12.1128 170.507 12.2634 171.278 12.2634H176.191V14.0326H178.678ZM172.276 6.03351H176.191V10.4596H172.276C171.909 10.4596 171.639 10.3968 171.466 10.2715C171.328 10.1492 171.259 9.95151 171.259 9.66921V6.80523C171.259 6.51676 171.328 6.31582 171.466 6.20297C171.617 6.09013 171.887 6.03351 172.276 6.03351ZM195.641 6.03351H190.556V8.61211H195.641C196.037 8.61211 196.303 8.55568 196.447 8.44265C196.585 8.32672 196.655 8.12591 196.655 7.84052V6.80529C196.655 6.51682 196.585 6.31588 196.447 6.20304C196.303 6.09019 196.036 6.03358 195.641 6.03358V6.03351ZM188.339 14.0702V4.35544H196.636C197.401 4.35544 197.966 4.50284 198.333 4.7915C198.671 5.08939 198.844 5.57251 198.844 6.24061V8.40514C198.844 9.05753 198.671 9.5343 198.333 9.83238C197.975 10.1366 197.41 10.2871 196.636 10.2871H190.556V14.0703H188.339L188.339 14.0702ZM204.114 10.193H208.368L206.259 6.24061L204.114 10.193ZM199.766 14.0702L205.243 4.35544H207.426L213.001 14.0702H210.46L209.293 11.9434H203.135L202.003 14.0702H199.766Z" fill="currentColor"></path></g><defs><linearGradient id="paint0_footer" x1="14.7116" y1="9.54966" x2="17.1327" y2="18.1194" gradientUnits="userSpaceOnUse"><stop stop-color="#0EC539"></stop><stop offset="1" stop-color="#2DF9FC"></stop></linearGradient><linearGradient id="paint1_footer" x1="9.51244" y1="0.281452" x2="19.0329" y2="16.168" gradientUnits="userSpaceOnUse"><stop stop-color="#0EC539"></stop><stop offset="1" stop-color="#2DF9FC"></stop></linearGradient><clipPath id="clip0_footer"><rect class="apc-wordmark-sm" width="176" height="14" fill="white"></rect></clipPath></defs></svg></div>
+              <p class="footer-mission">Единый отраслевой ИТ-интегратор и центр компетенций цифровизации агропромышленного комплекса.</p>
+              <span class="footer-copy">© 2026 АО «Агропромцифра»</span>
+            </div>
+
+            <div>
+              <h4 class="footer-col-title">Разделы</h4>
+              <ul class="footer-col-list">
+                <li><a href="index.html#routes">Бизнесу</a></li>
+                <li><a href="index.html#routes">Государству</a></li>
+                <li><a href="index.html#tasks">Задачи и услуги</a></li>
+                <li><a href="index.html#cases">Проекты и кейсы</a></li>
+                <li><a href="about.html">О компании</a></li>
+                <li><a href="contacts.html">Контакты и реквизиты</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer-col-title">Платформы и продукты</h4>
+              <ul class="footer-col-list">
+                <li><button type="button" data-drawer="prod-ecp">ЕЦП АПК</button></li>
+                <li><button type="button" data-drawer="prod-agroport">АгроПорт</button></li>
+                <li><button type="button" data-drawer="prod-biopulse">БиоПульс</button></li>
+                <li><button type="button" data-drawer="prod-bilingvo">Билингво</button></li>
+                <li><button type="button" data-drawer="prod-pusk">ПУСК</button></li>
+                <li><button type="button" data-drawer="prod-atlas">Атлас рынков</button></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer-col-title">Связь</h4>
+              <ul class="footer-col-list">
+                <li><a href="tel:+74952601416">+7 (495) 260-14-16</a></li>
+                <li><a href="mailto:sales@agropromcifra.ru">sales@agropromcifra.ru</a></li>
+                <li><a href="tel:+74951203955">+7 (495) 120-39-55</a></li>
+                <li><a href="mailto:info@agropromcifra.ru">info@agropromcifra.ru</a></li>
+              </ul>
+              <div class="footer-socials" aria-label="Социальные сети">
+                <a href="https://max.ru/id7708420238_biz" target="_blank" rel="noopener noreferrer" class="footer-social-pill">MAX</a>
+                <a href="https://t.me/agropromcifra" target="_blank" rel="noopener noreferrer" class="footer-social-pill">Telegram</a>
+                <a href="https://vk.com/agropromcifra" target="_blank" rel="noopener noreferrer" class="footer-social-pill">ВКонтакте</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-legal-bar">
+            <div class="footer-legal-links">
+              <button type="button" data-drawer="doc-codex">Кодекс этики</button>
+              <button type="button" data-drawer="doc-sout">Результаты СОУТ</button>
+              <button type="button" data-drawer="doc-anticorruption">Антикоррупционная политика</button>
+              <button type="button" data-drawer="doc-it">Сведения об ИТ-деятельности</button>
+              <button type="button" data-drawer="doc-cookies">Файлы cookie</button>
+              <button type="button" data-drawer="doc-privacy">Обработка ПДн</button>
+              <a href="contacts.html#requisites">Реквизиты</a>
+            </div>
+            <button type="button" class="defense-toggle-link" id="defenseToggleBtn" title="Показать аргументацию концепции для защиты (Shift+G)">Режим защиты</button>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <!-- INTERNAL PAGE PREVIEW DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true">
+    <aside class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+      <div class="drawer-head">
+        <span class="drawer-badge" id="drawerBadge">Внутренняя страница</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="drawer-body" id="drawerBody">
+        <h3 id="drawerTitle"></h3>
+        <p class="drawer-lead" id="drawerLead"></p>
+        <div class="drawer-kpis" id="drawerKpis"></div>
+        <div class="drawer-tabs" id="drawerTabs"></div>
+        <div class="drawer-blocks" id="drawerBlocks"></div>
+      </div>
+      <div class="drawer-foot">
+        <a href="#contact" class="btn-primary drawer-cta" id="drawerCta">Обсудить задачу</a>
+      </div>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
