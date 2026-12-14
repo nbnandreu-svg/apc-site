@@ -1,6 +1,7 @@
 (() => {
   const section = document.querySelector('#scale .footprint-data');
   if (!section) return;
+  const block = section.closest('#scale');
   const stats = section.querySelector('.footprint-stats');
   const slides = [...stats.children];
   const tracks = [...section.querySelectorAll('.fp-track')];
@@ -15,7 +16,7 @@
     toggle.classList.toggle('paused', paused);
     toggle.setAttribute('aria-label', paused ? 'Включить смену показателей' : 'Приостановить смену показателей');
     if (!timer) return;
-    if (paused || !visible || document.hidden) timer.pause();
+    if (paused || !visible || document.hidden || block.hasAttribute('data-entry')) timer.pause();
     else timer.play();
   }
   function show(n, manual = false) {
@@ -57,6 +58,7 @@
     origin = null;
   }, {passive:true});
   document.addEventListener('visibilitychange', playback);
+  block.addEventListener('coverage:ready', playback);
   new IntersectionObserver(([entry]) => {
     visible = entry.intersectionRatio >= .32;
     playback();
