@@ -5,6 +5,8 @@
   const stats = section.querySelector('.footprint-stats');
   const slides = [...stats.children];
   const tracks = [...section.querySelectorAll('.fp-track')];
+  const labels = tracks.map(button => button.getAttribute('aria-label'));
+  // Archived previews still use a separate button.
   const toggle = section.querySelector('.fp-play');
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   let paused = motion.matches;
@@ -13,8 +15,16 @@
   let timer;
 
   function playback() {
-    toggle.classList.toggle('paused', paused);
-    toggle.setAttribute('aria-label', paused ? 'Включить смену показателей' : 'Приостановить смену показателей');
+    const action = paused ? 'Продолжить смену показателей' : 'Приостановить смену показателей';
+    if (toggle) {
+      toggle.classList.toggle('paused', paused);
+      toggle.setAttribute('aria-label', action);
+    } else {
+      tracks.forEach((button, i) => {
+        button.title = i === index ? action : labels[i];
+        button.setAttribute('aria-label', i === index ? labels[i] + '. ' + action : labels[i]);
+      });
+    }
     if (!timer) return;
     if (paused || !visible || document.hidden || block.hasAttribute('data-entry')) timer.pause();
     else timer.play();
@@ -38,8 +48,15 @@
   }
   section.querySelector('.fp-prev').onclick = () => show(index-1, true);
   section.querySelector('.fp-next').onclick = () => show(index+1, true);
-  tracks.forEach((button, i) => button.onclick = () => show(i, true));
-  toggle.onclick = () => { paused = !paused; playback(); };
+  function togglePlayback() {
+    paused = !paused;
+    playback();
+  }
+  tracks.forEach((button, i) => button.onclick = () => {
+    if (i === index && !toggle) togglePlayback();
+    else show(i, true);
+  });
+  if (toggle) toggle.onclick = togglePlayback;
   motion.addEventListener('change', () => { paused = motion.matches; playback(); });
   section.addEventListener('keydown', e => {
     if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
